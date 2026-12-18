@@ -1,0 +1,14 @@
+node_modules/
+.astro/
+.cloudflare/
+.wrangler/
+dist/
+
+# Local variables and secrets
+.env
+.env.*
+!.env.example
+.dev.vars*
+
+*.log
+.DS_Store
