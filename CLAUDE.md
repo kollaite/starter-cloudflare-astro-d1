@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-An app on Cloudflare Workers with a database: Astro, React, Tailwind and D1 (SQLite). It comes with a small notes example.
+An app on Cloudflare Workers with a database: Astro, Tailwind and D1 (SQLite). It comes with a small notes example.
 
 ## Commands
 
@@ -14,7 +14,7 @@ An app on Cloudflare Workers with a database: Astro, React, Tailwind and D1 (SQL
 
 - `src/pages/`: routes by file path. Pages are prerendered to static files unless they export `prerender = false`.
 - `src/pages/api/`: API routes. Each exports `prerender = false` and functions named `GET`, `POST`, … typed `APIRoute`.
-- `src/components/`: React components. They're interactive only with a `client:` directive, such as `client:load`.
+- `src/components/`: Astro components. For anything interactive, write plain TypeScript in the component's `<script>`; there is no UI framework, so don't add one unless asked.
 - `src/layouts/Layout.astro`: the HTML shell. `src/styles/global.css`: Tailwind 4 (no config file).
 - `src/lib/`: code and types shared by pages, API routes and components.
 - `migrations/`: D1 migrations, applied in order.

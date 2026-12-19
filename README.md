@@ -1,6 +1,6 @@
 # Cloudflare + Astro + D1
 
-An app on Cloudflare Workers with a database: Astro, React, Tailwind and D1 (SQLite). It comes with a small notes example.
+An app on Cloudflare Workers with a database: Astro, Tailwind and D1 (SQLite). It comes with a small notes example.
 
 ## Run it
 
@@ -19,7 +19,7 @@ The database runs on your computer, in `.cloudflare/`. `npm run dev` creates its
 
 - `src/pages/index.astro`: the home page. Every file in `src/pages/` is a route.
 - `src/pages/api/notes/`: the notes API, reading and writing D1.
-- `src/components/Notes.tsx`: the React component that uses it.
+- `src/components/Notes.astro`: the component that uses it.
 - `migrations/`: the database's tables.
 
 To change the database, run `npm run db:new add_tags`, write SQL in the new file, and restart `npm run dev`.

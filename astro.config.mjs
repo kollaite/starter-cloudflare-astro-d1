@@ -1,7 +1,6 @@
 // @ts-check
 import { defineConfig } from "astro/config";
 import cloudflare from "@astrojs/cloudflare";
-import react from "@astrojs/react";
 import tailwindcss from "@tailwindcss/vite";
 
 // https://docs.astro.build/en/reference/configuration-reference/
@@ -10,7 +9,6 @@ export default defineConfig({
   // To turn them on: https://docs.astro.build/en/guides/integrations-guide/cloudflare/
   adapter: cloudflare({ imageService: "compile" }),
   session: false,
-  integrations: [react()],
   server: {
     // PORT is honoured so hosted previews (such as Kollaite's Studio, which sets PORT=3000) can run it.
     port: Number(process.env.PORT) || 4321,

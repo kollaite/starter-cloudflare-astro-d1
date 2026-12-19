@@ -1,6 +1,6 @@
 ---
 import Layout from "../layouts/Layout.astro";
-import Notes from "../components/Notes";
+import Notes from "../components/Notes.astro";
 
 // This page is prerendered at build time and served as a static asset.
 const steps = [
@@ -20,7 +20,7 @@ const steps = [
     </p>
 
     <div class="mt-10">
-      <Notes client:load />
+      <Notes />
     </div>
 
     <h2 class="mt-12 font-semibold">Start here</h2>
