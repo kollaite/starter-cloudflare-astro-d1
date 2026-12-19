@@ -28,6 +28,6 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "cf": "^1.2.0",
-    "typescript": "^6.0.3"
+    "typescript": "^7.0.2"
   }
 }
